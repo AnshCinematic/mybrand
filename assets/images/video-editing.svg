@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Cinematic video editing and color grading suite">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191815" />
+      <stop offset="55%" stop-color="#121210" />
+      <stop offset="100%" stop-color="#1F1A14" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="0.65" cy="0.32" r="0.55">
+      <stop offset="0%" stop-color="#B88B58" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#8C6843" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#121210" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="framePreview" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D241B" />
+      <stop offset="50%" stop-color="#6B4D30" />
+      <stop offset="100%" stop-color="#D7B48A" />
+    </linearGradient>
+    <linearGradient id="trackGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8C6843" />
+      <stop offset="100%" stop-color="#C89F70" />
+    </linearGradient>
+    <linearGradient id="wheelShadow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A5568" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#262420" />
+      <stop offset="100%" stop-color="#A88259" stop-opacity="0.6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="750" fill="url(#bgGrad)" />
+  <rect width="1200" height="750" fill="url(#amberGlow)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#F6F5EF" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="150" x2="1200" y2="150" />
+    <line x1="0" y1="300" x2="1200" y2="300" />
+    <line x1="0" y1="450" x2="1200" y2="450" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+    <line x1="240" y1="0" x2="240" y2="750" />
+    <line x1="480" y1="0" x2="480" y2="750" />
+    <line x1="720" y1="0" x2="720" y2="750" />
+    <line x1="960" y1="0" x2="960" y2="750" />
+  </g>
+
+  <!-- Main NLE / Grading Window -->
+  <rect x="90" y="75" width="1020" height="600" rx="18" fill="#181714" stroke="#F6F5EF" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <!-- Top Toolbar -->
+  <rect x="90" y="75" width="1020" height="44" rx="18" fill="#201E1A" />
+  <rect x="90" y="102" width="1020" height="17" fill="#201E1A" />
+  <line x1="90" y1="119" x2="1110" y2="119" stroke="#F6F5EF" stroke-opacity="0.08" />
+  <circle cx="122" cy="97" r="5" fill="#8C6843" />
+  <circle cx="140" cy="97" r="5" fill="#F6F5EF" fill-opacity="0.22" />
+  <circle cx="158" cy="97" r="5" fill="#F6F5EF" fill-opacity="0.22" />
+  <rect x="495" y="88" width="210" height="18" rx="9" fill="#121210" stroke="#F6F5EF" stroke-opacity="0.08" />
+  <circle cx="514" cy="97" r="3" fill="#D4745E" />
+  <text x="530" y="101" fill="#EAE6DC" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">ANSH_MASTER_4K_24FPS</text>
+
+  <!-- Left Cinema Preview Monitor -->
+  <rect x="122" y="140" width="560" height="315" rx="10" fill="#0E0E0C" stroke="#F6F5EF" stroke-opacity="0.1" />
+  <rect x="134" y="152" width="536" height="291" rx="6" fill="url(#framePreview)" />
+  <!-- Letterbox Cinema Bars -->
+  <rect x="134" y="152" width="536" height="28" rx="4" fill="#0B0B09" fill-opacity="0.88" />
+  <rect x="134" y="415" width="536" height="28" rx="4" fill="#0B0B09" fill-opacity="0.88" />
+  <!-- Abstract Sun & Horizon in Preview -->
+  <circle cx="485" cy="260" r="56" fill="#F6E2C4" fill-opacity="0.25" />
+  <circle cx="485" cy="260" r="34" fill="#F6E2C4" fill-opacity="0.45" />
+  <path d="M134 358 Q 270 315 395 348 T 670 326 L 670 415 L 134 415 Z" fill="#171411" fill-opacity="0.78" />
+  <!-- Viewfinder Safe Guides -->
+  <g stroke="#F6F5EF" stroke-opacity="0.35" stroke-width="1.2" fill="none">
+    <path d="M158 205 L158 193 L170 193" />
+    <path d="M646 205 L646 193 L634 193" />
+    <path d="M158 390 L158 402 L170 402" />
+    <path d="M646 390 L646 402 L634 402" />
+    <circle cx="402" cy="297" r="14" stroke-opacity="0.25" />
+    <line x1="394" y1="297" x2="410" y2="297" stroke-opacity="0.3" />
+    <line x1="402" y1="289" x2="402" y2="305" stroke-opacity="0.3" />
+  </g>
+
+  <!-- Right Color Grading Panel -->
+  <rect x="704" y="140" width="374" height="315" rx="10" fill="#131210" stroke="#F6F5EF" stroke-opacity="0.08" />
+  <text x="726" y="166" fill="#A88259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">COLOR GRADE &#183; FILM LUT</text>
+
+  <!-- Three Color Wheels (Lift / Gamma / Gain) -->
+  <g transform="translate(768, 232)">
+    <circle cx="0" cy="0" r="38" fill="url(#wheelShadow)" stroke="#F6F5EF" stroke-opacity="0.18" />
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#F6F5EF" stroke-opacity="0.08" />
+    <circle cx="-8" cy="7" r="5" fill="#F6F5EF" stroke="#121210" stroke-width="1.5" />
+    <text x="0" y="56" text-anchor="middle" fill="#EAE6DC" fill-opacity="0.6" font-family="ui-sans-serif, sans-serif" font-size="10">LIFT</text>
+  </g>
+  <g transform="translate(891, 232)">
+    <circle cx="0" cy="0" r="38" fill="url(#wheelShadow)" stroke="#A88259" stroke-opacity="0.45" />
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#F6F5EF" stroke-opacity="0.08" />
+    <circle cx="9" cy="-5" r="5" fill="#E3BC8E" stroke="#121210" stroke-width="1.5" />
+    <text x="0" y="56" text-anchor="middle" fill="#EAE6DC" fill-opacity="0.6" font-family="ui-sans-serif, sans-serif" font-size="10">GAMMA</text>
+  </g>
+  <g transform="translate(1014, 232)">
+    <circle cx="0" cy="0" r="38" fill="url(#wheelShadow)" stroke="#F6F5EF" stroke-opacity="0.18" />
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#F6F5EF" stroke-opacity="0.08" />
+    <circle cx="11" cy="-9" r="5" fill="#F6E2C4" stroke="#121210" stroke-width="1.5" />
+    <text x="0" y="56" text-anchor="middle" fill="#EAE6DC" fill-opacity="0.6" font-family="ui-sans-serif, sans-serif" font-size="10">GAIN</text>
+  </g>
+
+  <!-- Tone Curve Scope -->
+  <rect x="726" y="316" width="330" height="118" rx="8" fill="#0D0D0B" stroke="#F6F5EF" stroke-opacity="0.07" />
+  <line x1="726" y1="375" x2="1056" y2="375" stroke="#F6F5EF" stroke-opacity="0.06" />
+  <line x1="891" y1="316" x2="891" y2="434" stroke="#F6F5EF" stroke-opacity="0.06" />
+  <path d="M736 424 C 792 414, 838 386, 891 364 C 948 340, 998 332, 1046 326" fill="none" stroke="#C89F70" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M736 424 C 800 416, 845 394, 891 375 C 942 354, 995 344, 1046 336" fill="none" stroke="#F6F5EF" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="891" cy="364" r="4.5" fill="#F6F5EF" />
+  <circle cx="972" cy="340" r="4" fill="#C89F70" />
+
+  <!-- Bottom Multi-Track Timeline -->
+  <rect x="122" y="474" width="956" height="176" rx="10" fill="#131210" stroke="#F6F5EF" stroke-opacity="0.08" />
+
+  <!-- Timecode Ruler -->
+  <line x1="122" y1="504" x2="1078" y2="504" stroke="#F6F5EF" stroke-opacity="0.08" />
+  <g stroke="#F6F5EF" stroke-opacity="0.28" stroke-width="1">
+    <line x1="160" y1="494" x2="160" y2="504" />
+    <line x1="240" y1="497" x2="240" y2="504" />
+    <line x1="320" y1="494" x2="320" y2="504" />
+    <line x1="400" y1="497" x2="400" y2="504" />
+    <line x1="480" y1="494" x2="480" y2="504" />
+    <line x1="560" y1="497" x2="560" y2="504" />
+    <line x1="640" y1="494" x2="640" y2="504" />
+    <line x1="720" y1="497" x2="720" y2="504" />
+    <line x1="800" y1="494" x2="800" y2="504" />
+    <line x1="880" y1="497" x2="880" y2="504" />
+    <line x1="960" y1="494" x2="960" y2="504" />
+    <line x1="1040" y1="497" x2="1040" y2="504" />
+  </g>
+
+  <!-- Track Labels -->
+  <text x="140" y="534" fill="#F6F5EF" fill-opacity="0.45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">V2</text>
+  <text x="140" y="574" fill="#F6F5EF" fill-opacity="0.65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">V1</text>
+  <text x="140" y="618" fill="#A88259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">A1</text>
+
+  <!-- Video Clips -->
+  <rect x="260" y="516" width="160" height="26" rx="5" fill="#2A2520" stroke="#A88259" stroke-opacity="0.6" />
+  <rect x="540" y="516" width="210" height="26" rx="5" fill="#2A2520" stroke="#A88259" stroke-opacity="0.6" />
+
+  <rect x="174" y="554" width="190" height="30" rx="6" fill="url(#trackGold)" fill-opacity="0.9" />
+  <rect x="370" y="554" width="245" height="30" rx="6" fill="#322A21" stroke="#C89F70" stroke-opacity="0.55" />
+  <rect x="621" y="554" width="180" height="30" rx="6" fill="url(#trackGold)" fill-opacity="0.75" />
+  <rect x="807" y="554" width="235" height="30" rx="6" fill="#272420" stroke="#F6F5EF" stroke-opacity="0.16" />
+
+  <!-- Audio Waveform Track -->
+  <rect x="174" y="598" width="868" height="34" rx="6" fill="#1C1A17" stroke="#A88259" stroke-opacity="0.28" />
+  <g stroke="#C89F70" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round">
+    <line x1="194" y1="615" x2="194" y2="615" />
+    <line x1="204" y1="609" x2="204" y2="621" />
+    <line x1="214" y1="605" x2="214" y2="625" />
+    <line x1="224" y1="610" x2="224" y2="620" />
+    <line x1="234" y1="604" x2="234" y2="626" />
+    <line x1="244" y1="607" x2="244" y2="623" />
+    <line x1="254" y1="612" x2="254" y2="618" />
+    <line x1="264" y1="606" x2="264" y2="624" />
+    <line x1="274" y1="602" x2="274" y2="628" />
+    <line x1="284" y1="608" x2="284" y2="622" />
+    <line x1="294" y1="611" x2="294" y2="619" />
+    <line x1="304" y1="605" x2="304" y2="625" />
+    <line x1="314" y1="607" x2="314" y2="623" />
+    <line x1="324" y1="603" x2="324" y2="627" />
+    <line x1="334" y1="609" x2="334" y2="621" />
+    <line x1="344" y1="612" x2="344" y2="618" />
+    <line x1="354" y1="604" x2="354" y2="626" />
+    <line x1="364" y1="606" x2="364" y2="624" />
+    <line x1="374" y1="608" x2="374" y2="622" />
+    <line x1="384" y1="603" x2="384" y2="627" />
+    <line x1="394" y1="610" x2="394" y2="620" />
+    <line x1="404" y1="605" x2="404" y2="625" />
+    <line x1="414" y1="602" x2="414" y2="628" />
+    <line x1="424" y1="608" x2="424" y2="622" />
+    <line x1="434" y1="611" x2="434" y2="619" />
+    <line x1="444" y1="606" x2="444" y2="624" />
+    <line x1="454" y1="604" x2="454" y2="626" />
+    <line x1="464" y1="609" x2="464" y2="621" />
+    <line x1="474" y1="607" x2="474" y2="623" />
+    <line x1="484" y1="602" x2="484" y2="628" />
+    <line x1="494" y1="605" x2="494" y2="625" />
+    <line x1="504" y1="611" x2="504" y2="619" />
+    <line x1="514" y1="608" x2="514" y2="622" />
+    <line x1="524" y1="604" x2="524" y2="626" />
+    <line x1="534" y1="607" x2="534" y2="623" />
+    <line x1="544" y1="610" x2="544" y2="620" />
+    <line x1="554" y1="603" x2="554" y2="627" />
+    <line x1="564" y1="606" x2="564" y2="624" />
+    <line x1="574" y1="612" x2="574" y2="618" />
+    <line x1="584" y1="605" x2="584" y2="625" />
+    <line x1="594" y1="603" x2="594" y2="627" />
+    <line x1="604" y1="609" x2="604" y2="621" />
+    <line x1="614" y1="607" x2="614" y2="623" />
+    <line x1="624" y1="604" x2="624" y2="626" />
+    <line x1="634" y1="610" x2="634" y2="620" />
+    <line x1="644" y1="606" x2="644" y2="624" />
+    <line x1="654" y1="602" x2="654" y2="628" />
+    <line x1="664" y1="608" x2="664" y2="622" />
+    <line x1="674" y1="611" x2="674" y2="619" />
+    <line x1="684" y1="605" x2="684" y2="625" />
+    <line x1="694" y1="607" x2="694" y2="623" />
+    <line x1="704" y1="603" x2="704" y2="627" />
+    <line x1="714" y1="609" x2="714" y2="621" />
+    <line x1="724" y1="612" x2="724" y2="618" />
+    <line x1="734" y1="604" x2="734" y2="626" />
+    <line x1="744" y1="606" x2="744" y2="624" />
+    <line x1="754" y1="608" x2="754" y2="622" />
+    <line x1="764" y1="603" x2="764" y2="627" />
+    <line x1="774" y1="610" x2="774" y2="620" />
+    <line x1="784" y1="605" x2="784" y2="625" />
+    <line x1="794" y1="607" x2="794" y2="623" />
+    <line x1="804" y1="604" x2="804" y2="626" />
+    <line x1="814" y1="609" x2="814" y2="621" />
+    <line x1="824" y1="606" x2="824" y2="624" />
+    <line x1="834" y1="603" x2="834" y2="627" />
+    <line x1="844" y1="611" x2="844" y2="619" />
+    <line x1="854" y1="608" x2="854" y2="622" />
+    <line x1="864" y1="604" x2="864" y2="626" />
+    <line x1="874" y1="607" x2="874" y2="623" />
+    <line x1="884" y1="610" x2="884" y2="620" />
+    <line x1="894" y1="605" x2="894" y2="625" />
+    <line x1="904" y1="608" x2="904" y2="622" />
+    <line x1="914" y1="603" x2="914" y2="627" />
+    <line x1="924" y1="606" x2="924" y2="624" />
+    <line x1="934" y1="611" x2="934" y2="619" />
+    <line x1="944" y1="608" x2="944" y2="622" />
+    <line x1="954" y1="605" x2="954" y2="625" />
+    <line x1="964" y1="609" x2="964" y2="621" />
+    <line x1="974" y1="607" x2="974" y2="623" />
+    <line x1="984" y1="612" x2="984" y2="618" />
+    <line x1="994" y1="610" x2="994" y2="620" />
+    <line x1="1004" y1="612" x2="1004" y2="618" />
+    <line x1="1014" y1="613" x2="1014" y2="617" />
+  </g>
+
+  <!-- Playhead -->
+  <line x1="560" y1="484" x2="560" y2="646" stroke="#F6F5EF" stroke-width="2" />
+  <polygon points="552,482 568,482 560,494" fill="#D4745E" />
+</svg>
